@@ -56,7 +56,7 @@ async function handleImproveSummary() {
   setAiError('')
 
   try {
-    const response = await fetch('http://localhost:3001/api/improve-summary', {
+    const response = await fetch('/api/improve-summary', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -95,7 +95,7 @@ async function handleImproveExperience() {
   setExperienceError('')
 
   try {
-    const response = await fetch('http://localhost:3001/api/improve-experience', {
+    const response = await fetch('/api/improve-experience', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -133,7 +133,7 @@ async function handleImproveSkills() {
   setSkillsError('')
 
   try {
-    const response = await fetch('http://localhost:3001/api/improve-skills', {
+    const response = await fetch('/api/improve-skills', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ skills: resume.skills }),
