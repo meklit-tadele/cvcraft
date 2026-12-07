@@ -1,32 +1,102 @@
-# React + TypeScript + Vite
+# CVCraft AI Resume Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+CVCraft is an AI-powered resume builder that helps users create professional resumes by improving their professional summaries, work experience descriptions, and skills using artificial intelligence.
 
-Currently, two official plugins are available:
+**Live Demo:** https://cvcraft-resume.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **AI Summary Improvement:** Enhance professional summaries while preserving the original meaning.
+- **AI Experience Improvement:** Improve work experience descriptions with clearer, more professional language.
+- **AI Skills Organization:** Organize and format skills into professional categories.
+- **Live Resume Preview:** View resume changes as you edit.
+- **PDF Export:** Download your completed resume as a PDF.
+- **Restore Original:** Recover the original professional summary after AI improvement.
+- **Responsive Design:** Use the application on desktop and mobile devices.
+- **Clear All Fields:** Reset the resume form and start again.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the Oxlint configuration
+- React
+- TypeScript
+- Vite
+- CSS
+- Node.js
+- Express
+- Google Gemini API
+- Vercel
+- GitHub
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Getting Started
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+### Prerequisites
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+- Node.js
+- npm
+- A Google Gemini API key
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/meklit-tadele/cvcraft.git
+   ```
+
+2. Navigate into the project:
+
+   ```bash
+   cd cvcraft
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env` file in the project root and add your Gemini API key:
+
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+
+5. Start the local development server:
+
+   ```bash
+   npm run dev
+   ```
+
+6. In a separate terminal, start the backend:
+
+   ```bash
+   npm run server
+   ```
+
+Open the local address displayed by Vite in your browser.
+
+## Environment Variables
+
+| Variable | Description |
+|---|---|
+| `GEMINI_API_KEY` | Google Gemini API key used for AI-powered resume improvements |
+
+**Security:** Never commit your `.env` file or expose your API key publicly.
+
+## Production
+
+CVCraft is deployed using Vercel. The production application uses serverless API functions and a securely configured environment variable.
+
+## Project Purpose
+
+CVCraft was developed as a software engineering portfolio project to explore frontend development, backend integration, AI-powered features, and deployment of a full-stack web application.
+
+## Author
+
+**Meklit Tadele**
+
+GitHub: [meklit-tadele](https://github.com/meklit-tadele)
+
+---
+
+*Built with React, TypeScript, and Google Gemini AI.*
