@@ -100,3 +100,19 @@ GitHub: [meklit-tadele](https://github.com/meklit-tadele)
 ---
 
 *Built with React, TypeScript, and Google Gemini AI.*
+## Screenshots
+
+### Homepage
+![CVCraft Homepage](CVCraft1.PNG)
+
+### Resume Builder
+![CVCraft Resume Builder](CVCraft2.PNG)
+
+### Additional Features
+![CVCraft Features](CVCraft3.PNG)
+
+### AI Features
+![CVCraft AI Features](CVCraft4.PNG)
+
+### Resume Preview
+![CVCraft Preview](CVCraft5.PNG)
