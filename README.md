@@ -106,13 +106,13 @@ GitHub: [meklit-tadele](https://github.com/meklit-tadele)
 ![CVCraft Homepage](CVCraft1.PNG)
 
 ### Resume Builder
-![CVCraft Resume Builder](CVCraft2.PNG)
+![CVCraft Features](CVCraft3.PNG)
 
 ### Additional Features
-![CVCraft Features](CVCraft3.PNG)
+![CVCraft Resume Builder](CVCraft2.PNG)
 
 ### AI Features
 ![CVCraft AI Features](CVCraft4.PNG)
-
-### Resume Preview
 ![CVCraft Preview](CVCraft5.PNG)
+
+
