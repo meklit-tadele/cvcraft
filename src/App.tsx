@@ -1,5 +1,6 @@
 
 import { useState } from 'react'
+import ReactMarkdown from 'react-markdown'
 import './App.css'
 
 type ResumeData = {
@@ -366,7 +367,9 @@ function handleRestoreSummary() {
 
                 <div className="document-section">
                   <h3>SKILLS</h3>
-                  <p>{resume.skills || 'Your skills will appear here.'}</p>
+                  <div className="skills-content">
+                    <ReactMarkdown>{resume.skills || 'Your skills will appear here.'}</ReactMarkdown>
+                  </div>
                 </div>
               </div>
             </section>
